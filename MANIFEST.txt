@@ -1,16 +1,16 @@
 # The Wheeler Atlas map data
 # File sizes in bytes. One file per line: <bytes><TAB><path>
 # MANIFEST.txt is not listed.
-# files: 796
-# bytes: 65266992
+# files: 797
+# bytes: 65279730
 
 19	.gitignore
 963	CONTRIBUTING.md
 35149	LICENSE
-32922	NOTICE.md
+33195	NOTICE.md
 10778	README.md
 12960	data-source/NA-REGISTER.csv
-27265	data-source/NOTICE.md
+27538	data-source/NOTICE.md
 5616	data-source/README.md
 35149	data-source/hb-gpl/LICENSE
 826	data-source/hb-gpl/NOTICE.md
@@ -508,6 +508,7 @@
 9019	data-source/scripts/fixes-2026/fix_qc21.py
 9450	data-source/scripts/fixes-2026/fix_qc22.py
 10240	data-source/scripts/fixes-2026/fix_qc23.py
+9177	data-source/scripts/fixes-2026/fix_qc24.py
 23960	data-source/scripts/fixes-2026/fix_qc4.py
 15126	data-source/scripts/fixes-2026/fix_qc5.py
 11794	data-source/scripts/fixes-2026/fix_qc6.py
@@ -684,8 +685,8 @@
 921353	site/eras/1500.json
 938676	site/eras/1530.json
 1139990	site/eras/1600.json
-1086437	site/eras/1650.json
-929440	site/eras/1700.json
+1087989	site/eras/1650.json
+930903	site/eras/1700.json
 922164	site/eras/1715.json
 939130	site/eras/1750.json
 883658	site/eras/1783.json

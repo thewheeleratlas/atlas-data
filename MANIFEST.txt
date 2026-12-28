@@ -1,16 +1,16 @@
 # The Wheeler Atlas map data
 # File sizes in bytes. One file per line: <bytes><TAB><path>
 # MANIFEST.txt is not listed.
-# files: 803
-# bytes: 65334171
+# files: 804
+# bytes: 65366323
 
 19	.gitignore
 963	CONTRIBUTING.md
 35149	LICENSE
-35525	NOTICE.md
+35973	NOTICE.md
 10778	README.md
 12960	data-source/NA-REGISTER.csv
-29868	data-source/NOTICE.md
+30316	data-source/NOTICE.md
 5616	data-source/README.md
 35149	data-source/hb-gpl/LICENSE
 826	data-source/hb-gpl/NOTICE.md
@@ -515,6 +515,7 @@
 9336	data-source/scripts/fixes-2026/fix_qc28.py
 9658	data-source/scripts/fixes-2026/fix_qc29.py
 9016	data-source/scripts/fixes-2026/fix_qc30.py
+10403	data-source/scripts/fixes-2026/fix_qc31.py
 23960	data-source/scripts/fixes-2026/fix_qc4.py
 15126	data-source/scripts/fixes-2026/fix_qc5.py
 11794	data-source/scripts/fixes-2026/fix_qc6.py
@@ -610,8 +611,8 @@
 252069	site/data/cultures.json
 70143	site/data/develop.json
 202324	site/data/eras.json
-657738	site/data/ovmain.json
-267798	site/data/realm-index.json
+657796	site/data/ovmain.json
+267818	site/data/realm-index.json
 44224	site/data/religions.json
 70392	site/dev/100.png
 102253	site/dev/1000.png
@@ -678,9 +679,9 @@
 401572	site/eras/100.json
 501077	site/eras/1000.json
 447389	site/eras/1066.json
-431489	site/eras/1100.json
+453733	site/eras/1100.json
 403503	site/eras/117.json
-727856	site/eras/1200.json
+726387	site/eras/1200.json
 730981	site/eras/1210.json
 711307	site/eras/1279.json
 712862	site/eras/1300.json
